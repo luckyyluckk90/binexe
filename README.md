@@ -2,6 +2,8 @@
 
 Streetwear clothing e-commerce storefront.
 
+Published via Cursor Cloud.
+
 ## Stack
 
 - Next.js (App Router) + TypeScript
